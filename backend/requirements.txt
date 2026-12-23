@@ -1,0 +1,19 @@
+# ============================================================
+# Шарага Бот — Backend зависимости
+# ============================================================
+
+# Telegram Bot
+aiogram==3.15.0
+
+# FastAPI и сервер
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.0
+
+# База данных
+sqlalchemy[asyncio]==2.0.36
+aiosqlite==0.20.0          # SQLite для MVP
+# asyncpg==0.30.0          # PostgreSQL для production (раскомментировать)
+
+# Утилиты
+python-dotenv==1.0.1       # Загрузка .env переменных
